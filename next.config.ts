@@ -1,7 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Avoid bundling xlsx incorrectly; used only on the client for export
+  serverExternalPackages: [],
+  poweredByHeader: false,
 };
 
 export default nextConfig;
